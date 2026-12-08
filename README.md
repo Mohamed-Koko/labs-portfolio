@@ -3,18 +3,20 @@
 
 # Labs Reference
 
+
 An index of links to the hands-on penetration testing labs I've completed while building my offensive security skills. Each entry has a short summary and links to the full write-up, including methodology, findings, and screenshots.
 
 
 
+
 ## Network & Port Testing
-- **Learning Lab:** [Lab name](link) - one-line summary
+- **Learning Lab:** [Metasploitable 2 Pentest Lab](https://github.com/Mohamed-Koko/metasploitable2-pentest-lab1) - Port scanning, service enumeration, and exploitation of a deliberately vulnerable Linux machine.
 - **Advanced Lab:** *Coming soon*
 
 
 
 ## Web Application Security
-- **Learning Lab:** [Lab name](link) - one-line summary
+- **Learning Lab:** [DVWA Pentest Lab](https://github.com/Mohamed-Koko/dvwa-pentest-lab2) - Finding and exploiting common web vulnerabilities in Damn Vulnerable Web Application.
 - **Advanced Lab:** *Coming soon*
 
 
@@ -29,8 +31,11 @@ An index of links to the hands-on penetration testing labs I've completed while 
 - **Learning Lab:** *Coming soon*
 - **Advanced Lab:** *Coming soon*
 
+
+
 ## Full Infrastructure Labs
-- **Infrastructure Lab 1:** *Coming soon*
+- **Infrastructure Lab 1:** [VulnHub DC-1 Pentest Lab](https://github.com/Mohamed-Koko/vulnhub-DC1-pentest-lab3) - End-to-end compromise of the DC-1 machine, from recon to root access.
+
+
+
 - **Infrastructure Lab 2:** *Coming soon*
-
-
