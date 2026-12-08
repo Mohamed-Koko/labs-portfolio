@@ -34,8 +34,8 @@ An index of links to the hands-on penetration testing labs I've completed while 
 
 
 ## Full Infrastructure Labs
-- **Learning Lab 1:** [VulnHub DC-1 Pentest Lab](https://github.com/Mohamed-Koko/vulnhub-DC1-pentest-lab3) - End-to-end compromise of the DC-1 machine, from recon to root access.
+- **Learning Lab:** [VulnHub DC-1 Pentest Lab](https://github.com/Mohamed-Koko/vulnhub-DC1-pentest-lab3) - End-to-end compromise of the DC-1 machine, from recon to root access.
+- **Advanced Lab 2:** *Coming soon*
+- **Advanced Lab 3:** *Coming soon*
 
 
-
-- **Infrastructure Lab 2:** *Coming soon*
