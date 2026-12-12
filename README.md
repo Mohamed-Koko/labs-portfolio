@@ -22,7 +22,7 @@ An index of links to the hands-on penetration testing labs I've completed while 
 
 
 ## Active Directory
-- **Learning Lab:** *Coming soon*
+- **Learning Lab:** https://github.com/Mohamed-Koko/SillyAuthority-pentest-lab4 - Active Directory, domain server take over 
 - **Advanced Lab:** *Coming soon*
 
 
